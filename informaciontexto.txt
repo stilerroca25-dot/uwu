@@ -1,0 +1,3 @@
+﻿Autor = Stiler Roca / Diego Carrillo / Jesus Paz / Melanie Gonzales / Michael Pozo / Antonio Reyes
+
+Guía = Para usar correctamente este programa, necesitas primero registrarte según el orden que aparece en inicio.
